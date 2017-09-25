@@ -8,3 +8,6 @@ S-Parameters (and others):
 * https://www.microwaves101.com/encyclopedias/s-parameter-utilities-spreadsheet
 * https://www.microwaves101.com/encyclopedias/measuring-characteristic-impedance
 * https://en.wikipedia.org/wiki/Scattering_parameters
+
+Ltspice 
+* http://www.linear.com/solutions/4678
