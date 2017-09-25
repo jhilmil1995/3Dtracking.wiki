@@ -12,3 +12,6 @@ S-Parameters (and others):
 Ltspice 
 * http://www.linear.com/solutions/4678
 * http://www.linear.com/solutions/1815
+
+Amplifying femto Amps 
+* http://www.ti.com/product/LMP7721
